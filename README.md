@@ -1,6 +1,6 @@
 # Kode ebook "Ngoding Flutter Bareng AI"
 
-Kode lengkap aplikasi **Catatan** dari ebook gratis *Ngoding Flutter Bareng AI — Mulai dari Nol di Windows: Cara Manual &
+Kode lengkap aplikasi **Catatan** dari ebook *Ngoding Flutter Bareng AI — Mulai dari Nol di Windows: Cara Manual &
 Dibantu AI sampai Aplikasi Catatan Jalan di HP* karya Saiful Bahri ([JagoFlutter](https://jagoflutter.com)).
 
 Kode di sini sama dengan kode di buku. Dibuat dan diuji dengan **Flutter 3.50.3 (stable) / Dart 3.14.3** di Windows 11:
@@ -66,5 +66,5 @@ Klik kanan → *Save link as*, lalu simpan ke folder `assets` proyekmu.
 
 ## Lisensi
 
-Kode di repo ini berlisensi MIT (lihat `LICENSE`): bebas dipakai, diubah, dan dipakai untuk proyekmu sendiri. Ebooknya
-gratis dan boleh dibagikan tanpa diubah; dapatkan di [jagoflutter.com](https://jagoflutter.com).
+Kode di repo ini berlisensi MIT (lihat `LICENSE`): bebas dipakai, diubah, dan dipakai untuk proyekmu sendiri. Info ebook-nya ada di
+[jagoflutter.com](https://jagoflutter.com).
