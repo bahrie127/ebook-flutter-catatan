@@ -3,7 +3,8 @@
 Kode lengkap aplikasi **Catatan** dari ebook gratis *Ngoding Flutter Bareng AI — Mulai dari Nol di Windows: Cara Manual &
 Dibantu AI sampai Aplikasi Catatan Jalan di HP* karya Saiful Bahri ([JagoFlutter](https://jagoflutter.com)).
 
-Kode di sini sama dengan kode di buku. Dibuat dan diuji dengan **Flutter 3.50.3 (stable) / Dart 3.14.3** di Windows 11.
+Kode di sini sama dengan kode di buku. Dibuat dan diuji dengan **Flutter 3.50.3 (stable) / Dart 3.14.3** di Windows 11:
+setiap tag lolos `flutter analyze` tanpa masalah, dan tag `bab-09` berhasil `flutter build apk --split-per-abi`.
 
 ## Isi
 
@@ -42,7 +43,8 @@ lainnya) dibuat ulang oleh Flutter:
 
 ```bash
 cd catatan
-flutter create . --platforms=android   # membuat folder android tanpa menimpa lib/
+flutter create . --platforms=android   # membuat folder android tanpa menimpa lib/ dan AndroidManifest.xml
+Remove-Item test\widget_test.dart      # uji bawaan masih memakai MyApp (Bab 7 langkah 5–8)
 flutter pub get
 flutter run                            # jalankan di emulator atau HP Android
 ```
