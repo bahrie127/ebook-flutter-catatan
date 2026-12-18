@@ -41,7 +41,7 @@ Di GitHub, pilih tag lewat tombol **main** (pemilih branch/tag) di atas daftar b
 Repo ini hanya berisi kode yang kamu tulis di buku (folder `lib`, `pubspec.yaml`, ikon). Folder platform (`android/` dan
 lainnya) dibuat ulang oleh Flutter:
 
-```bash
+```powershell
 cd catatan
 flutter create . --platforms=android   # membuat folder android tanpa menimpa lib/ dan AndroidManifest.xml
 Remove-Item test\widget_test.dart      # uji bawaan masih memakai MyApp (Bab 7 langkah 5–8)
